@@ -18,6 +18,9 @@ app.use(cors({
 /* require all the routes here */
 const authRouter = require('./routes/auth.routes')
 
+const interviewRouter = require('./routes/interview.routes')
+app.use("/api/interview", interviewRouter)
+
 
 /*using all the routers  here */
 app.use("/api/auth", authRouter) // agr apko auth related jitni bhi api's hone wali ha and apko usko accesss krna ha apko usko access krna hoga prefix("/api/auth") lagake..

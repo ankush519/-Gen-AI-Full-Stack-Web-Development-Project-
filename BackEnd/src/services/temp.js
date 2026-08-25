@@ -92,7 +92,6 @@ Results-driven Senior Full Stack Engineer with over 5 years of experience archit
 * **Certifications:** AWS Certified Developer – Associate (2023) | Meta Front-End Developer Professional Certificate (2022)[cite: 1]
 `
 
-
 const selfDescription = `
 Experienced Full Stack Software Engineer with over 5 years of expertise in building, scaling, and optimizing modern web applications. Specializing in React, Node.js, and TypeScript, I bridge the gap between high-performance, intuitive user interfaces and robust, scalable cloud backend systems. Throughout my career, I’ve specialized in microservices architecture, serverless infrastructure on AWS, real-time communications, and performance tuning—consistently delivering API response time improvements up to 40% and lowering operational overhead.  Beyond technical execution, I take pride in leading engineering initiatives, mentoring teammates, and fostering clean code standards across cross-functional Agile teams. Passionate about cloud-native software engineering, developer tools, and shipping seamless end-user experiences. 
 `

@@ -3,6 +3,7 @@ require("dotenv").config()// jab bhi hum .env file create krenge tab ham jo bhi 
 const app = require("./src/app")
 const connectToDB = require("./src/config/database")
 
+
 connectToDB()
 
 
